@@ -1,0 +1,522 @@
+{
+  "reference": "indie-figgyz-concept.png",
+  "sides": "Arm sides refer to Indie’s anatomical left and right.",
+  "setup": "Fit each part to your rig and assign joint pivots. The sourceRect is a crop on the source sheet, not a pivot. In profile, put the far arm behind the torso. Layer back hair behind the head and fringe above the face. Hide the front hair layer for the rear view.",
+  "directions": {
+    "front": {
+      "head": {
+        "file": "front/head.png",
+        "size": [
+          262,
+          263
+        ],
+        "sourceRect": [
+          84,
+          125,
+          262,
+          263
+        ]
+      },
+      "hair-front": {
+        "file": "front/hair-front.png",
+        "size": [
+          347,
+          317
+        ],
+        "sourceRect": [
+          453,
+          70,
+          347,
+          317
+        ]
+      },
+      "hair-back": {
+        "file": "front/hair-back.png",
+        "size": [
+          338,
+          301
+        ],
+        "sourceRect": [
+          872,
+          78,
+          338,
+          301
+        ]
+      },
+      "eyes": {
+        "file": "front/eyes.png",
+        "size": [
+          162,
+          76
+        ],
+        "sourceRect": [
+          83,
+          552,
+          263,
+          123
+        ]
+      },
+      "mouth-expressions": {
+        "file": "front/mouth-expressions.png",
+        "size": [
+          306,
+          57
+        ],
+        "sourceRect": [
+          476,
+          604,
+          306,
+          57
+        ]
+      },
+      "mouth-smile": {
+        "file": "front/mouth-smile.png",
+        "size": [
+          68,
+          23
+        ]
+      },
+      "mouth-laugh": {
+        "file": "front/mouth-laugh.png",
+        "size": [
+          73,
+          50
+        ]
+      },
+      "mouth-frown": {
+        "file": "front/mouth-frown.png",
+        "size": [
+          72,
+          28
+        ]
+      },
+      "arm-right": {
+        "file": "front/arm-right.png",
+        "size": [
+          265,
+          230
+        ],
+        "sourceRect": [
+          894,
+          506,
+          265,
+          230
+        ]
+      },
+      "arm-left": {
+        "file": "front/arm-left.png",
+        "size": [
+          147,
+          279
+        ],
+        "sourceRect": [
+          159,
+          891,
+          147,
+          279
+        ]
+      },
+      "torso": {
+        "file": "front/torso.png",
+        "size": [
+          280,
+          250
+        ],
+        "sourceRect": [
+          486,
+          919,
+          280,
+          250
+        ]
+      },
+      "legs": {
+        "file": "front/legs.png",
+        "size": [
+          296,
+          363
+        ],
+        "sourceRect": [
+          894,
+          852,
+          296,
+          363
+        ]
+      }
+    },
+    "left": {
+      "head": {
+        "file": "left/head.png",
+        "size": [
+          276,
+          333
+        ],
+        "sourceRect": [
+          79,
+          36,
+          276,
+          333
+        ]
+      },
+      "hair-front": {
+        "file": "left/hair-front.png",
+        "size": [
+          315,
+          344
+        ],
+        "sourceRect": [
+          461,
+          17,
+          315,
+          344
+        ]
+      },
+      "hair-back": {
+        "file": "left/hair-back.png",
+        "size": [
+          321,
+          351
+        ],
+        "sourceRect": [
+          887,
+          17,
+          321,
+          351
+        ]
+      },
+      "eyes": {
+        "file": "left/eyes.png",
+        "size": [
+          86,
+          62
+        ],
+        "sourceRect": [
+          120,
+          518,
+          201,
+          145
+        ]
+      },
+      "mouth-expressions": {
+        "file": "left/mouth-expressions.png",
+        "size": [
+          102,
+          274
+        ],
+        "sourceRect": [
+          564,
+          466,
+          102,
+          274
+        ]
+      },
+      "mouth-smile": {
+        "file": "left/mouth-smile.png",
+        "size": [
+          77,
+          50
+        ]
+      },
+      "mouth-laugh": {
+        "file": "left/mouth-laugh.png",
+        "size": [
+          77,
+          77
+        ]
+      },
+      "mouth-frown": {
+        "file": "left/mouth-frown.png",
+        "size": [
+          77,
+          42
+        ]
+      },
+      "arm-left": {
+        "file": "left/arm-left.png",
+        "size": [
+          125,
+          364
+        ],
+        "sourceRect": [
+          957,
+          432,
+          125,
+          364
+        ]
+      },
+      "arm-right": {
+        "file": "left/arm-right.png",
+        "size": [
+          111,
+          378
+        ],
+        "sourceRect": [
+          164,
+          846,
+          111,
+          378
+        ]
+      },
+      "torso": {
+        "file": "left/torso.png",
+        "size": [
+          177,
+          367
+        ],
+        "sourceRect": [
+          527,
+          837,
+          177,
+          367
+        ]
+      },
+      "legs": {
+        "file": "left/legs.png",
+        "size": [
+          165,
+          401
+        ],
+        "sourceRect": [
+          929,
+          837,
+          165,
+          401
+        ]
+      }
+    },
+    "right": {
+      "head": {
+        "file": "right/head.png",
+        "size": [
+          246,
+          305
+        ],
+        "sourceRect": [
+          104,
+          61,
+          246,
+          305
+        ]
+      },
+      "hair-front": {
+        "file": "right/hair-front.png",
+        "size": [
+          297,
+          292
+        ],
+        "sourceRect": [
+          479,
+          45,
+          297,
+          292
+        ]
+      },
+      "hair-back": {
+        "file": "right/hair-back.png",
+        "size": [
+          336,
+          319
+        ],
+        "sourceRect": [
+          867,
+          38,
+          336,
+          319
+        ]
+      },
+      "eyes": {
+        "file": "right/eyes.png",
+        "size": [
+          76,
+          65
+        ],
+        "sourceRect": [
+          137,
+          518,
+          180,
+          154
+        ]
+      },
+      "mouth-expressions": {
+        "file": "right/mouth-expressions.png",
+        "size": [
+          97,
+          202
+        ],
+        "sourceRect": [
+          595,
+          488,
+          97,
+          202
+        ]
+      },
+      "mouth-smile": {
+        "file": "right/mouth-smile.png",
+        "size": [
+          69,
+          25
+        ]
+      },
+      "mouth-laugh": {
+        "file": "right/mouth-laugh.png",
+        "size": [
+          69,
+          44
+        ]
+      },
+      "mouth-frown": {
+        "file": "right/mouth-frown.png",
+        "size": [
+          69,
+          23
+        ]
+      },
+      "arm-left": {
+        "file": "right/arm-left.png",
+        "size": [
+          234,
+          306
+        ],
+        "sourceRect": [
+          910,
+          440,
+          234,
+          306
+        ]
+      },
+      "arm-right": {
+        "file": "right/arm-right.png",
+        "size": [
+          214,
+          349
+        ],
+        "sourceRect": [
+          115,
+          822,
+          214,
+          349
+        ]
+      },
+      "torso": {
+        "file": "right/torso.png",
+        "size": [
+          181,
+          338
+        ],
+        "sourceRect": [
+          534,
+          812,
+          181,
+          338
+        ]
+      },
+      "legs": {
+        "file": "right/legs.png",
+        "size": [
+          174,
+          415
+        ],
+        "sourceRect": [
+          934,
+          799,
+          174,
+          415
+        ]
+      }
+    },
+    "back": {
+      "head": {
+        "file": "back/head.png",
+        "size": [
+          263,
+          342
+        ],
+        "sourceRect": [
+          79,
+          33,
+          263,
+          342
+        ]
+      },
+      "hair-front": {
+        "file": "back/hair-front.png",
+        "size": [
+          275,
+          248
+        ],
+        "sourceRect": [
+          472,
+          42,
+          275,
+          248
+        ]
+      },
+      "hair-back": {
+        "file": "back/hair-back.png",
+        "size": [
+          357,
+          347
+        ],
+        "sourceRect": [
+          856,
+          19,
+          357,
+          347
+        ]
+      },
+      "eyes": null,
+      "mouth-expressions": null,
+      "arm-left": {
+        "file": "back/arm-left.png",
+        "size": [
+          117,
+          367
+        ],
+        "sourceRect": [
+          966,
+          406,
+          117,
+          367
+        ]
+      },
+      "arm-right": {
+        "file": "back/arm-right.png",
+        "size": [
+          111,
+          398
+        ],
+        "sourceRect": [
+          164,
+          815,
+          111,
+          398
+        ]
+      },
+      "torso": {
+        "file": "back/torso.png",
+        "size": [
+          337,
+          368
+        ],
+        "sourceRect": [
+          446,
+          810,
+          337,
+          368
+        ]
+      },
+      "legs": {
+        "file": "back/legs.png",
+        "size": [
+          179,
+          433
+        ],
+        "sourceRect": [
+          944,
+          805,
+          179,
+          433
+        ]
+      }
+    }
+  }
+}
